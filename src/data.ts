@@ -3,7 +3,6 @@ import collins from './assets/team/collins.png'
 import mariette from './assets/team/mariette.png'
 import mireku from './assets/team/mireku.png'
 import nkechi from './assets/team/nkechi.png'
-import nkiru from './assets/team/nkiru.png'
 import obiageli from './assets/team/obiageli.png'
 import ogor from './assets/team/ogor.png'
 import sheila from './assets/team/sheila.png'
@@ -63,7 +62,7 @@ export const team: Person[] = [
     location: 'Maryland and New York, U.S.A.',
     photo: ogor,
   },
-  { name: 'Mrs. Nkiru Nwankwo', role: 'Banker', location: 'Lagos, Nigeria', photo: nkiru },
+  { name: 'Mrs. Nkiru Nwankwo', role: 'Banker', location: 'Lagos, Nigeria', photo: sheila, shrink: true },
   {
     name: 'Mrs. Chinelo Okaro-Nwansi',
     role: 'Business Manager',
@@ -71,7 +70,6 @@ export const team: Person[] = [
     photo: chinelo,
     noZoom: true,
   },
-  { name: 'Sheila Nwankwo', role: 'Banker', location: 'Nigeria', photo: sheila, shrink: true },
   { name: 'Barr. Obiageli Okaro', role: 'Lawyer', location: 'Abuja, Nigeria', photo: obiageli },
   {
     name: 'Mr. Mireku Kwabena Francis',
